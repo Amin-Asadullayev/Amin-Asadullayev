@@ -5,7 +5,7 @@
 **Full-Stack Developer & Embedded Systems Enthusiast**
 
 I'm a student who loves building things close to the metal, from microcontrollers to full-stack web apps.
-Currently working on **[Fristad](https://github.com/Amin-Asadullayev/Fristad)**.
+Currently working on **[Aella](https://github.com/Amin-Asadullayev/aella)**.
 
 ---
 
